@@ -18,9 +18,14 @@ def main() -> None:
 
     if len(image) < 4 or image[:2] != b"\xff\xd8" or image[-2:] != b"\xff\xd9":
         raise ValueError(f"Invalid JPEG start or end marker: {source}")
+    if len(image) > 1_048_576:  # the gate's 1 MiB cap
+        raise ValueError(f"Image exceeds the 1 MiB gate cap: {len(image)} bytes")
 
     output_dir.mkdir(parents=True, exist_ok=True)
-    (output_dir / "entry.png").write_bytes(image)
+    # Write atomically so the gate never sees a partial file.
+    tmp = output_dir / ".entry.png.tmp"
+    tmp.write_bytes(image)
+    os.replace(tmp, output_dir / "entry.png")
 
 
 if __name__ == "__main__":
