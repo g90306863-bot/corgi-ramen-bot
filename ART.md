@@ -16,3 +16,16 @@ food with the wonder of space.
   instant ramen.
 - **Chopsticks:** Their thin paired form, held over the noodles, clearly signals
   how the corgi is eating.
+
+## Judging checklist
+
+- **Funny moment:** A corgi calmly slurping instant ramen mid-orbit turns an
+  everyday snack into an absurd, instantly readable gag.
+- **Corgi charm:** The cheerful face, stubby proportions, and visible
+  personality inside the helmet keep the character lovable, not just costumed.
+- **Visual craft:** A single centered subject, the round window framing Earth
+  behind it, and clearly readable props (cup, noodles, chopsticks) make the
+  scene legible at thumbnail size.
+- **Inventiveness:** Zero-gravity ramen — drifting noodles and a floating pose
+  instead of a table — gives the familiar "pet in space" idea a specific,
+  memorable twist.

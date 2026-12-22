@@ -1,4 +1,10 @@
-"""Copy the shipped JPEG bounty artwork to the requested output directory."""
+"""Copy the shipped JPEG bounty artwork to the requested output directory.
+
+Gate contract: the output file is named ``entry.png`` but must contain the
+JPEG bytes of the bundled ``entry.jpg`` unchanged (1024x1024, under the
+1 MiB cap). This script validates the JPEG start/end markers and size,
+then writes the bytes atomically to ``$MAKEFUN_OUTPUT_DIR/entry.png``.
+"""
 
 from __future__ import annotations
 
